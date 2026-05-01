@@ -1,0 +1,9 @@
+quantum_env/
+venv/
+__pycache__/
+*.pyc
+*.pth
+*.npz
+outputs/*.npy
+outputs/*.pth
+outputs/*.npz
